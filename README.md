@@ -1,5 +1,7 @@
 # pid_v2
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 基于 **STM32F407VET6** 与 **FreeRTOS** 的大疆 **M3508 P19 + C620** 单轴位置伺服控制固件。通过参考轨迹整形、位置-速度双环串级 PID 与到位保持状态机，实现高精度、低超调且静置无抖动的位置控制，并支持串口在线调参、VOFA+ 波形监控及 Python 自动化测试。
 
 ## 核心特性
